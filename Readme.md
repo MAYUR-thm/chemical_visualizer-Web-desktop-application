@@ -44,22 +44,43 @@ The core of this project is a shared API. This ensures data consistency and real
 
 #### 2. Backend and Desktop Setup
 Open your terminal in the root project folder:
+
+#### first install the requirements
+
+'pip install -r requirements.txt'
+
+"Then follow the below steps"
+1. move to frontend folder
+'cd frontend'
+
+2. install npm
+'npm install'
+
+3. run the npm
+'npm run dev'
+
+### you get the local host link open it to browser and do not close it
+
+
 1.  **Activate virtual environment:**
-    * Windows: `venv\Scripts\activate`
+Open a second terminal:
+in this also first move to the root folder of project
+
+1. 'python -m venv venv'
+
+ 2.   * Windows: `venv\Scripts\activate`
     * Mac/Linux: `source venv/bin/activate`
 2.  **Install dependencies:** `pip install -r requirements.txt`
 3.  **Prepare database:** `python manage.py migrate`
 4.  **Start API:** `python manage.py runserver`
 
-#### 3. Web Frontend Setup
-Open a second terminal:
-1.  **Navigate to folder:** `cd frontend`
-2.  **Install packages:** `npm install`
-3.  **Start dashboard:** `npm run dev`
 
-#### 4. Running the Desktop App
-Open a third terminal (with your virtual environment active):
-1.  **Run command:** `python desktop_app.py`
+#### 3. Running the Desktop App
+Open a third terminal (with your virtual environment active in root folder):
+
+1. 'venv\scripts\activate'
+
+2.  **Run command:** `python desktop_app.py`
 
 ---
 
